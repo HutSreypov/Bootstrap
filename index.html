@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #backToTopBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: none;
+            z-index: 1000;
+        }
+
+        .carousel-inner img {
+            height: 82vh;
+        }
+
+        ul {
+            padding-right: 100px;
+            gap: 50px;
+            font-size: 24px;
+        }
+
+        .navbar-brand {
+            font-size: 24px;
+            padding-left: 40px;
+        }
+
+        .section {
+            height: 40vh;
+        }
+
+        .section h1 {
+            font-size: 42px;
+        }
+
+        .section p {
+            font-size: 20px;
+        }
+
+        .card-img-top {
+            height: 50vh;
+        }
+
+        .Buy {
+            display: flex;
+            justify-content: center;
+        }
+
+        .row {
+            display: flex;
+            row-gap: 30px;
+        }
+
+        .contact {
+            display: flex;
+            justify-content: space-around;
+            padding-top: 40px;
+        }
+
+        form {
+            padding: 20px;
+            width: 34%;
+            box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.2);
+            border-radius: 20px;
+        }
+
+        .text {
+            text-align: center;
+        }
+
+        .footer-container {
+            background: #F5F2E9;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+            height: 44vh;
+        }
+
+        .footer-container p {
+            font-size: 18px;
+        }
+
+        .footer-1 {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-top: 28px;
+        }
+
+        .footer-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            font-size: 26px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar bg-danger-subtle sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Bakery Cake</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Product</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-warning-subtle text-black text-center p-5 section">
+        <div class="container">
+            <h1 class="display-4">Welcome to My Bekery Cake</h1>
+            <p class="lead">A bakery cake is a type of cake that is professionally made and sold at a bakery. These
+                cakes are usually crafted with high-quality ingredients and decorated with skill and creativity.</p>
+        </div>
+    </section>
+
+    <!-- Carousel -->
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="/img/51590t2.webp" class="d-block w-100" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="/img/easy-lemon-layer-cake-hero-e54adca.jpg" class="d-block w-100" alt="Slide 2">
+            </div>
+            <div class="carousel-item">
+                <img src="/img/polar-bear-cake.webp" class="d-block w-100" alt="Slide 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="container my-5">
+        <div class="text-center mb-4">
+            <h2>Our Product</h2>
+            <p class="text-muted">Bakery cakes often come in a variety of flavors such as chocolate, vanilla, red
+                velvet, carrot, and more. They are typically frosted with buttercream, fondant, whipped cream, or
+                ganache and can be adorned with fruits, nuts, edible flowers, or intricate icing designs.</p>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="/img/1.png" class="card-img-top" alt="Service 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text">We build modern and responsive websites using the latest technologies.</p>
+                        <a href="#services" class="btn btn-info btn-lg mt-3 Buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="/img/2.png" class="card-img-top" alt="Service 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Graphic Design</h5>
+                        <p class="card-text">From logos to full branding, we create stunning visuals for your brand.</p>
+                        <a href="#services" class="btn btn-info btn-lg mt-3 Buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="/img/4.png" class="card-img-top" alt="Service 3">
+                    <div class="card-body">
+                        <h5 class="card-title">SEO Optimization</h5>
+                        <p class="card-text">Improve your search engine rankings and drive traffic with our SEO
+                            services.</p>
+                        <a href="#services" class="btn btn-info btn-lg mt-3 Buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="/img/5.png" class="card-img-top" alt="Service 3">
+                    <div class="card-body">
+                        <h5 class="card-title">SEO Optimization</h5>
+                        <p class="card-text">Improve your search engine rankings and drive traffic with our SEO
+                            services.</p>
+                        <a href="#services" class="btn btn-info btn-lg mt-3 Buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="/img/6.png" class="card-img-top" alt="Service 3">
+                    <div class="card-body">
+                        <h5 class="card-title">SEO Optimization</h5>
+                        <p class="card-text">Improve your search engine rankings and drive traffic with our SEO
+                            services.</p>
+                        <a href="#services" class="btn btn-info btn-lg mt-3 Buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="/img/7.png" class="card-img-top" alt="Service 3">
+                    <div class="card-body">
+                        <h5 class="card-title">SEO Optimization</h5>
+                        <p class="card-text">Improve your search engine rankings and drive traffic with our SEO
+                            services.</p>
+                        <a href="#services" class="btn btn-info btn-lg mt-3 Buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-light py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2>Contact Us</h2>
+                <p class="text-muted">We'd love to hear from you</p>
+            </div>
+            <div class="contact">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.013835042956!2d104.88050867409812!3d11.550865044433856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951add5e2cd81%3A0x171e0b69c7c6f7ba!2sPasserelles%20num%C3%A9riques%20Cambodia%20(PNC)!5e0!3m2!1sen!2skh!4v1757119766511!5m2!1sen!2skh"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <form>
+                    <div class="text">
+                        <h1>Information</h1>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <input type="text" class="form-control" placeholder="First Name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <input type="emainl" class="form-control" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Last Name" required>
+                    </div>
+                    <div class="text-center">
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary px-5">Send Message</button>
+                        </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-1">
+                <h2>Socail Media</h2>
+                <div class="footer-icon">
+                    <i class='bx bxl-facebook-circle'></i>
+                    <p>Faecbook</p>
+                </div>
+                <div class="footer-icon">
+                    <i class='bx bxl-instagram-alt'></i>
+                    <p>Instagram</p>
+                </div>
+                <div class="footer-icon">
+                    <i class='bx bxl-telegram'></i>
+                    <p>Telegram</p>
+                </div>
+            </div>
+            <div class="footer-1">
+                <h2>Type of products</h2>
+                <p>Brownise</p>
+                <p>Cookies</p>
+                <p>Braed</p>
+                <p>Cake</p>
+            </div>
+            <div class="footer-1">
+                <h2>Owner</h2>
+                <p>Nang Chhitchanut</p>
+                <p>Hut Sreypov</p>
+                <p>Lek Sinat</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" class="btn btn-primary">
+        ↑ Top
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script for Back to Top Button -->
+    <!-- <script>
+        const btn = document.getElementById("backToTopBtn");
+
+        window.onscroll = () => {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                btn.style.display = "block";
+            } else {
+                btn.style.display = "none";
+            }
+        };
+
+        btn.onclick = () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+    </script> -->
+</body>
+
+</html>
